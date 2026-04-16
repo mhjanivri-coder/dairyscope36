@@ -1,0 +1,1 @@
+Repaired conception analytics to count all AI records directly from female reproduction parities by AI date and saved AI result.\n

@@ -1,0 +1,5 @@
+Final stable patchwork build.
+- Conception analytics count all saved AI records directly from female reproduction parities.
+- Month-wise, quarter-wise, bull-wise, and parity-wise conception summaries use AI date and saved AI result.
+- Built successfully with npm run build.
+- Added dompurify dependency required by jsPDF build path.
